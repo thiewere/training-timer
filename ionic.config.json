@@ -1,0 +1,7 @@
+{
+  "name": "training-timer",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
